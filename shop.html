@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Garments | Royal Couture</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar"><span>ROYAL COUTURE LIMITED</span><span>Currency: <select id="currencySelect" onchange="changeCurrency()"><option value="KES">KES</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="GBP">GBP</option></select></span><span>+254 714 957 057</span></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo-wrap"><img src="assets/images/logo.jpg" alt="Royal Couture"><div><b>ROYAL COUTURE</b><span>LIMITED • KENYA</span></div></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a><a href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="https://wa.me/254714957057" target="_blank">Order on WhatsApp</a>
+    <button class="ham" onclick="toggleMenu()">☰</button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a><a href="contact.html">Contact</a></div>
+</header>
+
+<section class="page-hero"><div class="container"><h1>Our Garments</h1><p>Kitenge, Native, Regal Suits, Corporate &amp; more. Select what you love, add to My Selection, send enquiry.</p></div></section>
+
+<section class="section" style="padding:40px 0">
+  <div class="container">
+    <div class="controls">
+      <input id="searchInput" placeholder="Search e.g Koito, Suit, Kitenge..." onkeyup="renderProducts()">
+      <select id="catFilter" onchange="renderProducts()">
+        <option value="all">All Categories</option>
+        <option value="female">Kitenge - Female</option>
+        <option value="male">Kitenge - Male</option>
+        <option value="suits">Regal Suits</option>
+        <option value="native">Native Wear</option>
+        <option value="corporate">Corporate Wear</option>
+        <option value="ready">Ready-to-Wear</option>
+        <option value="bespoke">Bespoke</option>
+        <option value="street">Street Wear</option>
+        <option value="avant">Avant-garde</option>
+      </select>
+    </div>
+    <div id="productGrid" class="product-grid"></div>
+    <p class="note">Prices coming soon. Enquiry only details confirmed on WhatsApp.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div><img src="assets/images/logo.jpg" class="foot-logo" alt="Logo"><p>Experience Excellence.</p></div>
+    <div><h4>Explore</h4><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a></div>
+    <div><h4>Contact</h4><p>+254 714 957 057</p><p>chesroyalcouture@gmail.com</p></div>
+  </div>
+  <div class="foot-bottom">© 2026 Royal Couture Limited</div>
+</footer>
+
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-head"><h3>My Selection</h3><button onclick="toggleCart()">×</button></div>
+  <p style="font-size:13px;color:#666;padding-top:10px">Currency: <b id="cartCurrency">KES</b></p>
+  <div id="cartItems"></div>
+  <div class="cart-foot"><p><span id="cartCountText">0 items</span> selected</p><p id="cartTotalRow" style="display:none">Total: <b id="cartTotal">KSh 0</b></p><button class="btn-gold" style="width:100%" onclick="checkout()">Send Enquiry via WhatsApp →</button></div>
+</div>
+
+<div class="bottom-bar">
+  <div class="bottom-bar-inner">
+    <div class="bottom-left" onclick="toggleCart()">
+      <div class="bottom-count"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M6 7h12l1 14H5L6 7zm3 0a3 3 0 0 1 6 0"/></svg><i id="cartCount">0</i></div>
+      <div><b>My Selection</b><span id="cartCountText2">0 items • Tap to view</span></div>
+    </div>
+    <div class="bottom-actions">
+      <button class="btn-bottom-enquiry" onclick="toggleCart()">View Selection</button>
+      <a class="btn-bottom-wa" href="https://wa.me/254714957057" target="_blank"><span>WhatsApp</span></a>
+    </div>
+  </div>
+</div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

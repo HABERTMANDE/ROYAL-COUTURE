@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Royal Couture</title>
+<meta name="description" content="Contact Royal Couture Kenya - Nairobi. WhatsApp +254 714 957 057.">
+<link rel="icon" href="assets/images/logo.jpg">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar"><span>ROYAL COUTURE LIMITED • EXPERIENCE EXCELLENCE</span><span>+254 714 957 057</span></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo-wrap"><img src="assets/images/logo.jpg" alt="Royal Couture Limited"><div><b>ROYAL COUTURE</b><span>LIMITED • KENYA</span></div></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a><a href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="https://wa.me/254714957057?text=Hello%20Royal%20Couture" target="_blank">Order on WhatsApp</a>
+    <button class="ham" onclick="toggleMenu()">☰</button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a><a href="contact.html">Contact</a></div>
+</header>
+
+<section class="page-hero"><div class="container"><h1>Contact Us</h1><p>We reply fast on WhatsApp. Send your design, occasion and date.</p></div></section>
+
+<section class="section">
+  <div class="container booking-grid">
+    <div>
+      <p class="label">ROYAL COUTURE KENYA</p>
+      <h2 style="font-size:clamp(30px,4vw,44px)">Let's Talk<br><span style="color:#7B2CBF">Royal.</span></h2>
+      <div class="contact-mini" style="margin-top:20px">
+        <p><b>Phone / WhatsApp:</b> +254 714 957 057</p>
+        <p><b>Email:</b> chesroyalcouture@gmail.com</p>
+        <p><b>Instagram:</b> @_royal_couturehouse_ke</p>
+        <p><b>TikTok:</b> Royal Couture Kenya</p>
+        <p><b>Facebook:</b> Royal Couture Kenya</p>
+        <p><b>Location:</b> Nairobi, Kenya</p>
+        <p><b>Hours:</b> Mon - Sat, 8am - 8pm</p>
+      </div>
+      <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
+        <a href="https://wa.me/254714957057" target="_blank" class="btn-gold">Chat on WhatsApp →</a>
+        <a href="booking.html" class="btn-purple">Book a Fitting →</a>
+      </div>
+    </div>
+    <form class="form" onsubmit="sendBooking(event)">
+      <h3>Send Us a Message</h3>
+      <input id="bName" placeholder="Your Name" required>
+      <input id="bPhone" placeholder="Your Phone" required>
+      <select id="bType"><option>General Enquiry</option><option>Kitenge</option><option>Regal Suit</option><option>Native - Koito / Nyombo / Ruracio</option><option>Corporate / Mass Production</option><option>Custom Design</option></select>
+      <input type="date" id="bDate">
+      <textarea id="bMsg" placeholder="Your message..."></textarea>
+      <button class="btn-gold">Send via WhatsApp →</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div><img src="assets/images/logo.jpg" class="foot-logo" alt="Royal Couture Limited"><p>Experience Excellence.</p></div>
+    <div><h4>Explore</h4><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a></div>
+    <div><h4>Contact</h4><p>+254 714 957 057</p><p>chesroyalcouture@gmail.com</p></div>
+  </div>
+  <div class="foot-bottom">© 2026 Royal Couture Limited</div>
+</footer>
+
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-head"><h3>My Selection</h3><button onclick="toggleCart()">×</button></div>
+  <p style="font-size:13px;color:#666;padding-top:10px">Currency: <b id="cartCurrency">KES</b></p>
+  <div id="cartItems"></div>
+  <div class="cart-foot"><p><span id="cartCountText">0 items</span> selected</p><p id="cartTotalRow" style="display:none">Total: <b id="cartTotal">KSh 0</b></p><button class="btn-gold" style="width:100%" onclick="checkout()">Send Enquiry via WhatsApp →</button></div>
+</div>
+
+<div class="bottom-bar">
+  <div class="bottom-bar-inner">
+    <div class="bottom-left" onclick="toggleCart()">
+      <div class="bottom-count"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M6 7h12l1 14H5L6 7zm3 0a3 3 0 0 1 6 0"/></svg><i id="cartCount">0</i></div>
+      <div><b>My Selection</b><span id="cartCountText2">0 items • Tap to view</span></div>
+    </div>
+    <div class="bottom-actions">
+      <button class="btn-bottom-enquiry" onclick="toggleCart()">View Selection</button>
+      <a class="btn-bottom-wa" href="https://wa.me/254714957057" target="_blank"><span>WhatsApp</span></a>
+    </div>
+  </div>
+</div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

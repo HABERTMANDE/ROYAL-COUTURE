@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Design | Royal Couture</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="topbar"><span>ROYAL COUTURE LIMITED</span><span>+254 714 957 057</span></div>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo-wrap"><img src="assets/images/logo.jpg" alt="Royal Couture"><div><b>ROYAL COUTURE</b><span>LIMITED • KENYA</span></div></a>
+    <nav class="nav-links"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a><a href="contact.html">Contact</a></nav>
+    <a class="nav-cta" href="https://wa.me/254714957057" target="_blank">Order on WhatsApp</a>
+    <button class="ham" onclick="toggleMenu()">☰</button>
+  </div>
+  <div id="mobileMenu" class="mobile-menu"><a href="index.html">Home</a><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a><a href="booking.html">Book Fitting</a></div>
+</header>
+
+<section class="page-hero"><div class="container"><h1>Send Your Customised Design</h1><p>Describe what you like style, fabric, colour, occasion, fit. We make it Royal.</p></div></section>
+
+<section class="section">
+  <div class="container">
+    <div class="custom-box">
+      <div>
+        <h3>Tell Us What You Like</h3>
+        <p style="color:#555;margin:10px 0">Describe your dream outfit. After sending, WhatsApp will open you can add photos there.</p>
+        <ul style="margin-left:18px;color:#555;line-height:1.9">
+          <li>What style / design do you want?</li>
+          <li>What fabric &amp; colour do you like?</li>
+          <li>What occasion is it for?</li>
+          <li>What is your size / measurements?</li>
+          <li>When do you need it?</li>
+        </ul>
+        <div class="inquiry-note">Tip: After you click SEND, WhatsApp will open you can add photos of designs you like there.</div>
+      </div>
+      <form class="form" onsubmit="sendCustomDesign(event)">
+        <h3>Custom Design Enquiry</h3>
+        <input id="cName" placeholder="Your Name *" required>
+        <input id="cPhone" placeholder="Your Phone e.g 0714..." required>
+        <select id="cCategory"><option>Kitenge - Female</option><option>Kitenge - Male</option><option>Regal Suit</option><option>Native - Koito / Nyombo / Ruracio</option><option>Corporate Wear</option><option>Bespoke Suit</option><option>Ready-to-Wear</option><option>Street Wear</option><option>Avant-garde</option><option>Other</option></select>
+        <input id="cColour" placeholder="Preferred Colour / Fabric e.g Red Ankara, Black Wool">
+        <input type="date" id="cDate">
+        <textarea id="cDesc" placeholder="Describe your likes in detail... e.g I want a long Kitenge maxi dress, fitted, with long sleeves, for ruracio, in blue and gold..." required></textarea>
+        <button class="btn-gold">Send Custom Design via WhatsApp</button>
+        <small>Opens WhatsApp to +254 714 957 057 with your description</small>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div><img src="assets/images/logo.jpg" class="foot-logo" alt="Logo"><p>Experience Excellence.</p></div>
+    <div><h4>Explore</h4><a href="shop.html">Garments</a><a href="gallery.html">Gallery</a><a href="custom.html">Custom Design</a></div>
+    <div><h4>Contact</h4><p>+254 714 957 057</p><p>chesroyalcouture@gmail.com</p></div>
+  </div>
+  <div class="foot-bottom">© 2026 Royal Couture Limited</div>
+</footer>
+
+<div id="cartDrawer" class="cart-drawer">
+  <div class="cart-head"><h3>My Selection</h3><button onclick="toggleCart()">×</button></div>
+  <p style="font-size:13px;color:#666;padding-top:10px">Currency: <b id="cartCurrency">KES</b></p>
+  <div id="cartItems"></div>
+  <div class="cart-foot"><p><span id="cartCountText">0 items</span> selected</p><p id="cartTotalRow" style="display:none">Total: <b id="cartTotal">KSh 0</b></p><button class="btn-gold" style="width:100%" onclick="checkout()">Send Enquiry via WhatsApp →</button></div>
+</div>
+
+<div class="bottom-bar">
+  <div class="bottom-bar-inner">
+    <div class="bottom-left" onclick="toggleCart()">
+      <div class="bottom-count"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M6 7h12l1 14H5L6 7zm3 0a3 3 0 0 1 6 0"/></svg><i id="cartCount">0</i></div>
+      <div><b>My Selection</b><span id="cartCountText2">0 items • Tap to view</span></div>
+    </div>
+    <div class="bottom-actions">
+      <button class="btn-bottom-enquiry" onclick="toggleCart()">View Selection</button>
+      <a class="btn-bottom-wa" href="https://wa.me/254714957057" target="_blank"><span>WhatsApp</span></a>
+    </div>
+  </div>
+</div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
